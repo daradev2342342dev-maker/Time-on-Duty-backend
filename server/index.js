@@ -66,12 +66,12 @@ app.get('/api/supabase', async (req, res) => {
 
 const clientBaseUrl = (process.env.CLIENT_URL || 'http://localhost:5173').split(',')[0].trim();
 
-app.get(['/api/admin', '/admin'], (req, res) => {
-  res.redirect(`${clientBaseUrl}/admin`);
+app.get(['/api/login', '/api/admin/login', '/login', '/admin/login'], (req, res) => {
+  res.redirect(`${clientBaseUrl}/login`);
 });
 
-app.get(['/api/login', '/api/admin/login', '/login'], (req, res) => {
-  res.redirect(`${clientBaseUrl}/login`);
+app.get(['/api/admin', '/admin', '/admin/*'], (req, res) => {
+  res.redirect(`${clientBaseUrl}/admin`);
 });
 
 app.get(['/api/telegram', '/api/bot'], (req, res) => {
