@@ -1,6 +1,6 @@
 import { supabase } from './supabaseClient';
 
-const API_BASE = import.meta.env.VITE_API_URL || '/api';
+const API_BASE = import.meta.env.VITE_API_URL || 'https://time-on-duty-backend.onrender.com/api';
 
 async function getAuthHeaders() {
   const { data } = await supabase.auth.getSession();
