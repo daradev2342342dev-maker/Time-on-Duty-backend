@@ -70,7 +70,7 @@ app.get('/api/admin', (req, res) => {
   res.redirect(`${clientBaseUrl}/admin`);
 });
 
-app.get('/api/login', (req, res) => {
+app.get(['/api/login', '/api/admin/login'], (req, res) => {
   res.redirect(`${clientBaseUrl}/login`);
 });
 
